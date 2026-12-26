@@ -183,7 +183,7 @@ test('vacuum on a raised lesion uses the same intake as pores, without dropping 
   const sound = new Proxy({}, { get: () => () => {} });
   const squeeze = createSqueezeJob({
     skin, threads, pores: { count: 0 }, hand: { model: { group }, tilt: [0, 0] },
-    warmth: () => 0, sound, bus: { emit() {} }, view: () => ({ lesions: [{ id: 1, pus: 0.8, u: 0.5, v: 0.5, r: 0.2 }] }),
+    warmth: () => 0, hurts() {}, sound, bus: { emit() {} }, view: () => ({ lesions: [{ id: 1, pus: 0.8, u: 0.5, v: 0.5, r: 0.2 }] }),
   });
   squeeze.down('suction', [0.5, 0.5]);
   let peak = 0;

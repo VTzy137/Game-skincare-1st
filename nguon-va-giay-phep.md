@@ -28,3 +28,7 @@ Lỗ chân lông, vân da, màu da, vết thương, dụng cụ, khăn phủ, á
 
 - Mã, hình hay shader của game Nhật trong ảnh tham khảo.
 - Ảnh bệnh nhân thật từ các trang y khoa.
+
+## Nha Khoa 3D
+
+[Tệp nha-khoa.html](nha-khoa.html) chứa bản quyền Three.js (MIT) và giấy phép [GNM Head v4.0 của Google](tai-nguyen/gnm-head-v4/LICENSE-APACHE-2.0.txt). [Công cụ tạo đầu nha khoa](game/tools/face/dental_head.py) lấy lưới da, tạo năm khuôn mặt hư cấu, điều chỉnh biểu cảm mắt và miệng, chia nhỏ bề mặt, tính vùng khuất rồi xuất [head.bin](game/nha-khoa/head.bin). Hai cung răng, lưỡi, khẩu cái, màu da, găng, dụng cụ và phim minh họa được tạo bằng mã. Ảnh nha khoa người dùng gửi chỉ dùng để tham khảo. [Tài liệu khảo sát](nghien-cuu/game-nha-khoa.md) ghi nguồn nội dung.
